@@ -1,0 +1,112 @@
+
+#agenda_veterinaria-table {
+  width: 95%;
+  max-width: 1000px;
+  margin: 0 auto 40px auto;
+  border-collapse: collapse;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#agenda_veterinaria-table thead {
+  color: #ffffff;
+  background: linear-gradient(90deg, #2364ee, #2154ee);
+}
+
+#agenda_veterinaria-table th,
+#agenda_veterinaria-table td {
+  padding: 12px 15px;
+  vertical-align: middle;
+  word-wrap: break-word;
+}
+
+#agenda_veterinaria-table th {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+}
+
+#agenda_veterinaria-table tbody tr {
+  background-color: #ffffff;
+}
+
+#agenda_veterinaria-table tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+#agenda_veterinaria-table tbody tr:hover {
+  background-color: #e2e6ea;
+  transition: background 0.2s;
+}
+
+#agenda_veterinaria-table td {
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+}
+
+.col-id {
+  font-weight: bold;
+  width: 40px;
+}
+
+.col-nome_tutor,
+.col-nome_pet {
+  font-weight: 600;
+  text-align: left;
+}
+
+.col-telefone {
+  width: 120px;
+}
+
+.col-especie,
+.col-raca,
+.col-idade_pet {
+  width: 80px;
+}
+
+.col-data_consulta {
+  width: 110px;
+}
+
+.col-objetivo {
+  max-width: 200px;
+  text-align: left;
+  white-space: normal;
+}
+
+.actions {
+  text-align: center;
+  width: 120px;
+}
+
+.actions i {
+  font-size: 18px;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.actions i:hover {
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+@media(max-width: 500px) {
+  #agenda_veterinaria-table {
+    font-size: 12px;
+  }
+  .col-objetivo {
+    max-width: 150px;
+  }
+  .col-nome_tutor, .col-nome_pet {
+    font-size: 13px;
+  }
+  .actions i {
+    font-size: 16px;
+  }
+}
